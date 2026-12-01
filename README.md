@@ -14,7 +14,8 @@
 
 <img width="2782" height="2218" alt="Untitled66_20261103212758" src="https://github.com/user-attachments/assets/f898ec3f-e93a-4f74-9c39-d7f574926442" /> 
 
-<p align="center"> <details>
+<div align="center">
+ <p align="center"> <details>
    <summary> more ‘bout me . </summary>
 
 
